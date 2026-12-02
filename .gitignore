@@ -1,0 +1,10 @@
+# Editor
+.vscode/
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db
+
+# Logs y archivos personales
+*.log
+notes.txt
